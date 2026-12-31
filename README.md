@@ -121,13 +121,4 @@ Import `road_accident.csv` into SQL Server as a table named `road_accident`, wit
 
 Open `Road_accident_analysis.pbix` in Power BI Desktop. If a refresh fails, update the file path under **Transform data → Data source settings**.
 
-## ⚠️ Data Quality Notes
 
-- **Accident IDs:** many `Accident_Index` values in the Excel file are damaged (for example, 110,304 rows share `2010000000000`), probably by conversion to scientific notation. A distinct count of this column from the Excel file undercounts accidents (94,766 for 2022 instead of 144,419 records). The accident figures above count records.
-- **Spelling errors:** `Fetal` should be `Fatal`, and `Auto traffic sigl` should be `Auto traffic signal`.
-- **Missing values:** mainly in `Carriageway_Hazards`, `Weather_Conditions` and `Road_Type`.
-
-## 👤 Author
-
-**Your Name**
-[GitHub](https://github.com/<your-username>) · [LinkedIn](https://linkedin.com/in/<your-profile>)
